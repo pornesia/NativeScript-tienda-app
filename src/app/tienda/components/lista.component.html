@@ -1,0 +1,8 @@
+<StackLayout>
+  <Label text="Productos disponibles" class="h2 m-10"></Label>
+
+  <StackLayout *ngFor="let p of productos" class="card m-10 p-10">
+    <Label [text]="'Producto: ' + p.nombre"></Label>
+    <Label [text]="'Precio: $' + p.precio"></Label>
+  </StackLayout>
+</StackLayout>

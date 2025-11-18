@@ -1,0 +1,11 @@
+<StackLayout>
+    <Label class="h2" [text]="titulo"></Label>
+
+    <Button text="Ver lista completa" [nsRouterLink]="['/tienda/lista']"></Button>
+
+    <Label text="Productos destacados:" class="h3"></Label>
+
+    <StackLayout>
+        <Label *ngFor="let item of productos" [text]="'• ' + item"></Label>
+    </StackLayout>
+</StackLayout>
